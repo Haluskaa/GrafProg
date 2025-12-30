@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='ISO-8859-1'  ?>
+<!DOCTYPE toc
+  PUBLIC "-//Sun Microsystems Inc.//DTD JavaHelp TOC Version 1.0//EN"
+         "http://java.sun.com/products/javahelp/toc_1_0.dtd">
+<toc version="1.0">
+  <tocitem text="Alapdolgok">
+    <tocitem text="Program kezelése" target="main"/>
+    <tocitem text="Irányítás" target="intro"/>
+    <tocitem text="Export" target="Export"/>
+    <tocitem text="Objektumok">
+      <tocitem text="Start" target="add"/>
+      <tocitem text="Stop"  target="alj"/>
+      <tocitem text="Metodus"  target="metodus"/>
+      <tocitem text="Utasítás"  target="utas"/>
+      <tocitem text="Feltétel"  target="fel"/>
+      <tocitem text="Be"  target="be"/>
+      <tocitem text="Ki"  target="ki"/>
+    </tocitem>
+    <tocitem text="Változók" target="view" />
+    <tocitem text="Jelek" target="jel" />
+    <tocitem text="Parancsok" target="par" />
+  </tocitem>
+</toc>

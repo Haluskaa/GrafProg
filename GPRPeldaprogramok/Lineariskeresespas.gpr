@@ -1,0 +1,16 @@
+Fõprogram();
+11
+0 1 4 6 5 2 3 4 3 9 8 3
+1 2 6 5 3 3 4 8 9 7 7
+0 0 1 0 0 0 1 2 2 0 0 2
+1 325 60 1
+6 325 210 2 long K = new Scanner(System.in).nextLine(); 
+4 325 360 3 1 long[] A = {10,4,15,2,6,8,12} ; long i = 0 ; long N = 7 ; 
+5 325 475 4 9 if ( i < N )
+5 325 625 6 8 if ( A[i] != K )
+4 175 510 3 1  i := i+1 ; 
+4 175 660 5 0 
+2 625 660
+7 475 660 7 System.out.println( "A keresett szám a tömben  a  "+i+". helyen található" ); 
+7 625 510 7 System.out.println( " A keresett elem nem található" ); 
+-

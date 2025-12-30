@@ -1,0 +1,13 @@
+Fõprogram();
+7
+3 3 4 5 0 1 2
+6 4 5 2 1 2 3
+1 2 0 0 0 0 0
+1 325 60 1
+4 325 210 2 1 long ertek := 0 ; 
+6 325 360 3 ertek = new Scanner(System.in).nextLine(); 
+5 325 475 6 4 if ( ertek%10 == 0 )
+4 175 510 5 1  ertek := 10-ertek%10 ; 
+4 175 360 2 0 
+2 475 510
+-

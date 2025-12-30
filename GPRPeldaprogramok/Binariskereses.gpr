@@ -1,0 +1,20 @@
+Fõprogram();
+16
+6 9 8 10 12 11 7 0 1 2 3 4 5 5 4 3 3 3 4 3
+9 8 10 3 13 13 8 1 2 3 4 5 7 6 12 11
+0 0 0 0 0 0 0 0 0 0 1 1 1 2 2 2 2 2 2 1
+1 325 60 1
+6 325 210 2 long K = new Scanner(System.in).nextLine(); 
+4 325 360 3 1 long[] A = {2,4,6,8,10,12,15} ; long N = 7 ; long also = 0 ; long felso = N ; long kozepso = (also+felso)/2 ; 
+5 325 475 4 11 if ( also <= felso )
+5 325 625 5 12 if ( A[kozepso] != K )
+5 325 775 7 6 if ( A[kozepso] > K )
+4 325 960 9 1 also = kozepso+1 ; 
+4 175 810 8 1 felso = kozepso-1 ; 
+4 25 810 10 1 kozepso = (also+felso)/2 ; 
+4 25 960 8 0
+4 25 510 3 0
+7 625 510 13 System.out.println( " A keresett elem nem található" ); 
+7 475 660 13 System.out.println( "A keresett szám a tömben  a  "+kozepso+". helyen található" ); 
+2 625 660
+-

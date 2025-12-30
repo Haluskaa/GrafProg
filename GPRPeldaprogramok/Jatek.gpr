@@ -1,0 +1,18 @@
+F�program();
+13
+0 1 2 3 3 4 4 8 7 10 5 9 11 5 4 4 4 3 3 3
+1 2 3 5 4 8 7 10 9 2 6 11 10 6 4
+0 0 0 1 2 1 2 0 0 0 0 0 0 0 2 2 2 2 2 1
+1 325 60 1
+4 325 210 2 1 long szam = Math.random()*100 ; long ertek = 0 ; long i = 1 ; 
+6 325 360 3 ertek = new Scanner(System.in).nextLine(); 
+5 325 475 5 4 if ( ertek == szam )
+5 325 625 8 7 if ( szam > ertek )
+7 625 510 6 System.out.println( i+". eltalaltad" ); 
+2 775 510
+7 325 810 9 System.out.println( "A gondolt szam kisebb" ); 
+7 175 660 10 System.out.println( "A gondolt szam nagyobb" ); 
+4 25 810 11 0 
+4 175 360 2 1  i += 1 ; 
+4 25 360 10 0 
+-

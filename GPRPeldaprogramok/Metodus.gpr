@@ -1,0 +1,21 @@
+Fõprogram();
+4
+0 1 2 3
+1 2 3 4
+0 0 0 0
+1 175 60 1
+4 325 60 2 1 long i = 10 ; 
+3 475 60 3 hozzaadd(); 
+7 625 60 4 System.out.println( i ); 
+2 775 60
+-
+hozzaadd();
+3
+0 2 3 3 3
+2 3 1
+0 0 0 0 0
+1 625 60 2
+2 625 510
+4 625 210 3 1 long k = i+4 ; i += 2 ; 
+7 625 360 1 System.out.println( k ); 
+-

@@ -1,0 +1,283 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <link rel="stylesheet" href="../jhexamples.css" type="text/css"><meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="GENERATOR" content="Mozilla/4.76 [en] (X11; U; Linux 2.4.1 i686) [Netscape]">
+   <title>Parancsok</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+<h1>
+Parancsok</h1>
+<h2>
+Matemetikai parancsok</h2>
+<h3>
+Math.abs(double a)  double</h3>
+<p>
+Vissza adja a megadott szám absolút erékét.&nbsp;</p> 
+<p>Paramétrek: a - melynek a vissza térési értéke abszolút lessz.&nbsp;</p>
+<p>Visszatérési érték :double.
+</p>
+<h3>
+Math.abs(long a)  long</h3>
+<p>
+Vissza adja a megadott szám absolút erékét.&nbsp;</p> 
+<p>Paramétrek: a - melynek a vissza térési értéke abszolút lessz.&nbsp;</p>
+<p>Visszatérési érték :long.
+</p>
+<h3>
+Math.ceil(double a)  double</h3>
+<p>
+A megadott számot lefelé kerekíti pl.:10.9---10.0 .&nbsp;</p> 
+<p>Paramétrek: a - a lekerekítendõ érték.&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+<h3>
+Math.floor(double a)  double</h3>
+<p>
+A megadott számot felfelé kerekíti pl.:10.1---11.0 .&nbsp;</p> 
+<p>Paramétrek: a - a felkerekítendõ érték.&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+<h3>
+Math.log(double a)  double</h3>
+<p>
+A megadott számból logaritmust von.&nbsp;</p> 
+<p>Paramétrek: a - érték .&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+<h3>
+Math.max(double a,double b)  double</h3>
+<p>
+Vissza adja a két szám közül a nagyobbat.&nbsp;</p> 
+<p>Paramétrek: a - érték , b - második érték .&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+</p>
+<h3>
+
+Math.min(double a,double b)  double</h3>
+<p>
+Vissza adja a két szám közül a kisebbet.&nbsp;</p> 
+<p>Paramétrek: a - érték , b - második érték .&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+</p>
+<h3>
+
+Math.max(long a,long b)  long</h3>
+<p>
+Vissza adja a két szám közül a nagyobbat.&nbsp;</p> 
+<p>Paramétrek: a - érték , b - második érték .&nbsp;</p>
+<p>Visszatérési érték : long.
+</p>
+</p>
+<h3>
+
+Math.min(long a,long b)  long</h3>
+<p>
+Vissza adja a két szám közül a kisebbet.&nbsp;</p> 
+<p>Paramétrek: a - érték , b - második érték .&nbsp;</p>
+<p>Visszatérési érték : long.
+</p>
+<h3>
+
+Math.pow(double a,double b)  double</h3>
+<p>
+Az elsõ értéket a második érékel hatványozza.&nbsp;</p> 
+<p>Paramétrek: a - alap , b - kitevõ .&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+<h3>
+
+Math.sqrt(double a)  double</h3>
+<p>
+A megadott szám gyöke.&nbsp;</p> 
+<p>Paramétrek: a - érék.&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+<h3>
+
+Math.round(double a)  long</h3>
+<p>
+A megadott számot kerekíti.&nbsp;</p> 
+<p>Paramétrek: a - érék.&nbsp;</p>
+<p>Visszatérési érték : long.
+</p>
+<h3>
+
+Math.random()  double</h3>
+<p>
+Kisorsol egy számot 0 és 1 közt.&nbsp;</p> 
+<p>Paramétrek: .&nbsp;</p>
+<p>Visszatérési érték : double.
+</p>
+<h2>
+Stringes parancsok</h2>
+
+<h3>
+charAt(long a)  char</h3>
+<p>
+Visszadja a szöveg megadott számú karakterét.&nbsp;</p> 
+<p>Paramétrek: a- hanyadik karaktert szeretnénk a szövegbõl.&nbsp;</p>
+<p>Visszatérési érték : char.&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "HELLO WORLD";.&nbsp;
+</p>
+<p>long res = str.charAt(0);.&nbsp;
+</p>
+<p>Eredmény: H.&nbsp;
+</p>
+
+<h3>
+charCodeAt(long a)  long</h3>
+<p>
+Visszadja a szöveg megadott számú karakterének a kodját.&nbsp;</p> 
+<p>Paramétrek: a- hanyadik karaktert szeretnénk a szövegbõl.&nbsp;</p>
+<p>Visszatérési érték : long.&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "HELLO WORLD";.&nbsp;
+</p>
+<p>long n = str.charCodeAt(0);.&nbsp;
+</p>
+<p>Eredmény: 72.&nbsp;
+</p>
+
+<h3>
+concat(String str) String</h3>
+<p>
+Hozzáadja a szöveghez a megadott paramétert.&nbsp;</p> 
+<p>Paramétrek: str- szöveg amit hozzá akarunk adni..&nbsp;</p>
+<p>Visszatérési érték : String.&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str1 = "HELLO ";.&nbsp;
+</p>
+<p>String str2 = "WORLD";.&nbsp;
+</p>
+<p>long res = str1.concat(str2);.&nbsp;
+</p>
+<p>Eredmény: HELLO WORLD.&nbsp;
+</p>
+
+<h3>
+fromCharCode(long a)  char</h3>
+<p>
+Visszadja a számkód karakterét.&nbsp;</p> 
+<p>Paramétrek: a- számkód.&nbsp;</p>
+<p>Visszatérési érték : char .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>long res = String.fromCharCode(65);.&nbsp;
+</p>
+<p>Eredmény: A.&nbsp;
+</p>
+
+<h3>
+indexOf(String str) long</h3>
+<p>
+Visszadja, hogy a keresett szöveg hanyadik a szövegben.&nbsp;</p> 
+<p>Paramétrek: str- keresett szöveg.&nbsp;</p>
+<p>Visszatérési érték : long .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "Hello world, welcome to the universe.";.&nbsp;
+</p>
+<p>long n = str.indexOf("welcome");.&nbsp;
+</p>
+<p>Eredmény: 13.&nbsp;
+</p>
+
+
+<h3>
+lastIndexOf(String str) long</h3>
+<p>
+Visszadja, hogy a keresett szöveg hanyadik a szövegben,de a végérõl kezdi keresni.&nbsp;</p> 
+<p>Paramétrek: str- keresett szöveg.&nbsp;</p>
+<p>Visszatérési érték : long .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "Hello planet earth, you are a great planet.";.&nbsp;
+</p>
+<p>long n = str.indexOf("planet");.&nbsp;
+</p>
+<p>Eredmény: 36.&nbsp;
+</p>
+
+<h3>
+replace(String regi,String uj) String</h3>
+<p>
+Kicseréli a szövegben a régi paraméteret az új paraméterre.&nbsp;</p> 
+<p>Paramétrek: regi- cserélendõ  szöveg.&nbsp;</p>
+<p>Paramétrek: uj- az új szöveg.&nbsp;</p>
+<p>Visszatérési érték : String .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "Ez egy mondat.";.&nbsp;
+</p>
+<p>String res = str.replace("mondat","szöveg");.&nbsp;
+</p>
+<p>Eredmény: Ez egy szöveg.&nbsp;
+</p>
+
+<h3>
+substring(long kezd,long veg) String</h3>
+<p>
+Kimásolja a szövegbõl a paraméterek közti részt.&nbsp;</p> 
+<p>Paramétrek: kezd- honantól másolja.&nbsp;</p>
+<p>Paramétrek: veg- meddig másolja.&nbsp;</p>
+<p>Visszatérési érték : String .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "Ez jó.";.&nbsp;
+</p>
+<p>String res = str.substring(3,5);.&nbsp;
+</p>
+<p>Eredmény: jó.&nbsp;
+</p>
+
+
+<h3>
+toLowerCase() String</h3>
+<p>
+Szöveg betûit kicsire alakítja át.&nbsp;</p> 
+<p>Paramétrek: .&nbsp;</p>
+<p>Visszatérési érték : String .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "Hello World!";.&nbsp;
+</p>
+<p>String res = str.toLowerCase();.&nbsp;
+</p>
+<p>Eredmény: hello world!.&nbsp;
+</p>
+
+<h3>
+toUpperCase() String</h3>
+<p>
+Szöveg betûit nagyra alakítja át.&nbsp;</p> 
+<p>Paramétrek: .&nbsp;</p>
+<p>Visszatérési érték : String .&nbsp;
+</p>
+<p>Példa:.&nbsp;
+</p>
+<p>String str = "Hello World!";.&nbsp;
+</p>
+<p>String res = str.toLowerCase();.&nbsp;
+</p>
+<p>Eredmény: HELLO WORLD!.&nbsp;
+</p>
+
+</body>
+</html>
