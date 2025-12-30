@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='ISO-8859-1' ?>
+<!DOCTYPE map
+  PUBLIC "-//Sun Microsystems Inc.//DTD JavaHelp Map Version 1.0//EN"
+         "http://java.sun.com/products/javahelp/map_1_0.dtd">
+
+<map version="1.0">
+	<mapID target="main" url="Pages/main.html" />
+	<mapID target="intro" url="Pages/Introduction.html" />
+	<mapID target="add" url="Pages/add.html" />
+      <mapID target="alj" url="Pages/alj.html" /> 
+      <mapID target="metodus" url="Pages/metodus.html" />
+      <mapID target="utas" url="Pages/utas.html" />
+      <mapID target="fel" url="Pages/fel.html" />
+      <mapID target="be" url="Pages/be.html" />
+      <mapID target="ki" url="Pages/ki.html" />
+	<mapID target="view" url="Pages/view.html" />
+	<mapID target="jel" url="Pages/jelek.html" />
+	<mapID target="par" url="Pages/par.html" />
+</map>
